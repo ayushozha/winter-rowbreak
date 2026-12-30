@@ -1,0 +1,33 @@
+@font-face{font-family:Athlete;src:url(assets/barlow-condensed-latin-800-normal.woff2);font-weight:800;font-display:swap}
+@font-face{font-family:Inter;src:url(assets/inter-latin-wght-normal.woff2);font-weight:100 900;font-display:swap}
+@font-face{font-family:Mono;src:url(assets/ibm-plex-mono-latin-500-normal.woff2);font-weight:500;font-display:swap}
+:root{--paper:#f4f3f0;--ink:#172c34;--line:#b6c1bd;--hi:#174746;--on:white}
+*{box-sizing:border-box}
+body{margin:0;color:var(--ink);background:var(--paper);font:500 16px/1.5 Inter,system-ui,sans-serif}
+h1,h2,h3,p{margin:0}
+h1,h2,h3{line-height:1.04;letter-spacing:-.052em}
+button,input,textarea,select{font:inherit;color:inherit;background:transparent;border:1px solid var(--line);border-radius:8px;min-width:0;max-width:100%;padding:10px 14px}
+button{cursor:pointer;font-weight:680}
+button:hover{box-shadow:inset 0 0 0 2px currentColor}
+button.primary{background:var(--hi);color:var(--on);border-color:transparent}
+button:disabled{opacity:.5;cursor:default}
+:focus-visible{outline:3px solid #5085ee;outline-offset:3px}
+textarea{resize:vertical;width:100%}
+small,.mono{font:500 13px/1.45 Mono,monospace;letter-spacing:.045em}
+.flex{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.split{display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap}
+main,header,footer{width:min(1320px,90%);margin:auto}
+main>*{min-width:0}
+header{padding:26px 0;border-bottom:1px solid var(--line)}
+footer{margin-top:38px;padding:22px 0;border-top:1px solid var(--line);font-size:14px}
+svg{max-width:100%;display:block}
+[hidden]{display:none!important}
+@media(max-width:750px){body{font-size:15px}header{padding:16px 0}button,input{font-size:14px;padding:10px}.mono,small{font-size:12px}footer{margin-top:20px}}
+h1{font-size:clamp(44px,6vw,88px);margin:48px 0}
+.work{display:grid;grid-template-columns:1.8fr 1fr;gap:3%;margin-top:16px}
+aside,article{padding:32px;border-radius:14px}
+article{background:white}aside{background:#174746;color:white}
+#plot{margin-top:26px}
+#rmse{font:64px Mono;margin:16px 0;color:#cbf6bb}
+label,input{display:block;width:100%}label{margin-top:30px}input{padding:0;margin-top:12px;accent-color:#cbf6bb}output{float:right}
+@media(max-width:760px){h1{margin:18px 0}.work{display:block}article,aside{padding:16px}aside{margin-top:16px}#rmse{font-size:44px;margin:8px 0}label{margin-top:16px}}

@@ -1,0 +1,7 @@
+{
+  "name": "Rowbreak",
+  "pitch": "Audit out-of-sample regression error with a holdout that keeps training rows and evaluation rows separate.",
+  "event": "Strela Challenge",
+  "eventUrl": "https://www.kaggle.com/competitions/strela-challenge",
+  "film": true
+}
