@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rowbreak</title>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.mjs"></script>
+</head>
+<body>
+<header class="split"><h2>▥ Rowbreak</h2><button id="download">Download audit ↓</button></header><main>
+<div class="split"><h1>Beyond the split</h1><small>SYNTHETIC DATA / 60 ROWS</small></div>
+<div class="work"><article><div class="split"><b>Observed vs fitted</b><small>TRAIN &nbsp; / &nbsp; HOLDOUT</small></div><div id="plot"></div></article>
+<aside><small>HOLDOUT RMSE</small><h2 id="rmse"></h2><p id="base"></p>
+<label>Training rows <output id="n"></output><input id="split" type="range" min="12" max="54" value="30"></label>
+<label>Ridge penalty <output id="k"></output><input id="penalty" type="range" min="0" max="100" value="2"></label></aside></div>
+</main><footer>Errors are measured in synthetic cents. Green shading marks the held-out rows. This is a competition diagnostic.</footer>
+</body></html>
